@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-6465473285974998">
 <title>Privacy Policy</title>
-<meta name="description" content="Privacy Policy for the Google Play version of Winter Potato Peeler Simulator (com.xueyue.potatopeel), including Google AdMob and Unity Ads advertising.">
+<meta name="description" content="Privacy Policy for the Google Play version of Winter Potato Peeler Simulator (com.xueyue.potatopeel), including Google AdMob and Unity Ads advertising and the Google Play Games leaderboard.">
 <link rel="icon" href="../../../icon.svg" type="image/svg+xml">
 <style>
   :root { --ink: #2E2418; --ink-soft: #6A5A45; --bg: #F3EBDD; --card: #FFFBF3; --line: #DCCBAE; --accent: #8A2A1E; }
@@ -29,12 +29,13 @@
   <nav><a href="../../../en/">← Blood Moon Studio</a><a href="../../../en/games/potato/">About the game</a><a href="zh/">中文</a></nav>
   <div class="card">
     <h1>Privacy Policy</h1>
-    <p class="meta">Version 2 · Effective December 2, 2026 (version 1: November 14, 2026) · Developer: Yue Pan, independent developer (publishing as Blood Moon Studio)</p>
-    <p>This Privacy Policy explains how the Google Play version of Winter Potato Peeler Simulator ("the Game") handles information. The Game is a single-player offline game. It has no accounts, no sign-in and no servers of its own.</p>
+    <p class="meta">Version 4 · Effective December 3, 2026 (version 1: November 14, 2026; versions 2 and 3: December 2, 2026) · Developer: Yue Pan, independent developer (publishing as Blood Moon Studio)</p>
+    <p>This Privacy Policy explains how the Google Play version of Winter Potato Peeler Simulator ("the Game") handles information. The Game is a single-player game. It has no account system of its own, no sign-up and no servers of its own; its leaderboard uses Google Play Games Services (see Section 3), and the whole game can be played without signing in. The optional in-app purchase "Remove Ads Forever" is handled by Google Play billing (see Section 4).</p>
     <h2>1. Information the developer collects</h2>
     <ul>
     <li>The developer does not collect, receive or store any personal information about you. We never ask for your name, email address, phone number or any other contact details.</li>
     <li>Your game progress, settings, language choice and in-game statistics are stored only on your device, in the Game's private storage. They are not uploaded anywhere. Uninstalling the Game or clearing its data deletes them permanently, and the developer cannot restore them.</li>
+    <li>The only game data that leaves your device is your completion time: if you are signed in to Google Play Games, it is submitted to the Google Play Games leaderboard (see Section 3).</li>
     </ul>
     <h2>2. Advertising (Google AdMob and Unity Ads)</h2>
     <ul>
@@ -47,22 +48,38 @@
     <li>You can also reset or delete your advertising ID, or opt out of ads personalization, in your device's Android settings.</li>
     <li>Learn more: Google Privacy Policy <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a> ; How Google uses information from apps that use its services <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a> ; Unity Privacy Policy <a href="https://unity.com/legal/privacy-policy" rel="noopener">https://unity.com/legal/privacy-policy</a> .</li>
     </ul>
-    <h2>3. Device permissions</h2>
+    <h2>3. Leaderboard (Google Play Games Services)</h2>
     <ul>
-    <li>Internet and network state: used only by the advertising SDK to load ads. The game itself works fully offline.</li>
+    <li>The Game uses Google Play Games Services (Google LLC) for its "Fastest Completion" leaderboard. After you accept this policy, the Game tries to sign you in automatically with the Google Play Games account on your device. You can decline or stay signed out; every game feature still works, but your time will not appear on the leaderboard.</li>
+    <li>Information involved when you are signed in: your Google Play Games player ID (different for each game), your Play Games display name and avatar, and the score the Game submits, which is your completion time (in milliseconds) for each completed run. Scores are submitted only when you complete a run (a score that could not be sent is retried at the next launch or when you tap Retry or Sign in on the results screen).</li>
+    <li>Your display name, avatar and scores on the leaderboard are shown to other players according to the profile visibility you choose in Google Play Games (everyone, friends only, or only you). The in-game results screen reads and shows only your own rank number; it does not read or store your own or other players' names or avatars. The Leaderboard button opens Google Play Games' own leaderboard screen.</li>
+    <li>This information is processed and stored by Google under its privacy policy. The developer never receives your email address or Google Account details. The developer may see leaderboard scores and the matching Play Games display names in Google Play Console, and uses them only to maintain the leaderboard (for example, removing obviously cheated scores). The Google Play Games Services SDK also collects analytics and diagnostic data to improve Google's service.</li>
+    <li>You can change your profile visibility, leave the Game, or delete your Play Games account and its game data at any time in your Google Play Games profile (<a href="https://play.google.com/games/profile" rel="noopener">https://play.google.com/games/profile</a> , <a href="https://myaccount.google.com" rel="noopener">https://myaccount.google.com</a> ).</li>
+    </ul>
+    <h2>4. In-app purchase (Google Play billing)</h2>
+    <ul>
+    <li>The Game offers one optional one-time purchase, "Remove Ads Forever". Purchases, payments and refunds are handled entirely by Google Play through the Google Play Billing Library (Google LLC). The developer never receives your payment method, billing address or Google Account information.</li>
+    <li>To check whether you have bought it, the Game asks Google Play on your device for the Game's purchase records (product, purchase state and purchase token). They are used only on your device to turn on "Remove Ads Forever", and the Game remembers locally that you own it; nothing is uploaded to the developer. The developer can see order records in the Google Play Console (order number, product, amount, country or region, status), used only for refunds and support.</li>
+    <li>On a new phone or after reinstalling, sign in with the same Google account and tap "Restore Purchase" in the Game. Refunds follow Google Play's refund policies; after a refund, "Remove Ads Forever" is turned off.</li>
+    <li>Learn more: Google Play Terms of Service <a href="https://play.google.com/about/play-terms/" rel="noopener">https://play.google.com/about/play-terms/</a> ; Google Privacy Policy <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a> .</li>
+    </ul>
+    <h2>5. Device permissions</h2>
+    <ul>
+    <li>Internet and network state: used by the advertising SDK to load ads, by Google Play Games Services to submit scores and look up your rank, and by Google Play billing to check your purchases. The game itself is playable offline.</li>
     <li>Vibration: used for haptic feedback in the game.</li>
-    <li>Advertising ID (com.google.android.gms.permission.AD_ID): used by the advertising SDK as described above.</li>
+    <li>Advertising ID (com.google.android.gms.permission.AD_ID): used by the advertising SDK as described in Section 2.</li>
+    <li>Google Play billing (com.android.vending.BILLING): used for the in-app purchase described in Section 4.</li>
     <li>The Game does not request access to your contacts, photos, files, camera, microphone or precise location.</li>
     </ul>
-    <h2>4. Children</h2>
+    <h2>6. Children</h2>
     <p>The Game is intended for a general audience and is not directed at children under 13. The developer does not knowingly collect personal information from children. If you believe a child has provided personal information through the Game, please contact us.</p>
-    <h2>5. Data security, retention and transfers</h2>
-    <p>Because the developer does not collect personal information, there is nothing for the developer to retain or transfer. Information processed by Google AdMob and Unity Ads is handled under their own policies and may be processed in countries other than your own.</p>
-    <h2>6. Your rights</h2>
-    <p>Depending on where you live, you may have rights to access, correct, delete or object to the processing of personal information. Since the developer holds no personal information about you, requests concerning advertising data should be made through the controls described in Section 2 or directly to Google or Unity. You can stop all data processing by the Game at any time by uninstalling it.</p>
-    <h2>7. Changes to this policy</h2>
+    <h2>7. Data security, retention and transfers</h2>
+    <p>Because the developer does not collect personal information, there is nothing for the developer to retain or transfer. Information processed by Google AdMob, Unity Ads, Google Play Games Services and Google Play billing is handled under their own policies, is encrypted in transit (HTTPS), and may be processed in countries other than your own.</p>
+    <h2>8. Your rights</h2>
+    <p>Depending on where you live, you may have rights to access, correct, delete or object to the processing of personal information. Since the developer holds no personal information about you, requests concerning advertising data should be made through the controls described in Section 2 or directly to Google or Unity. Leaderboard data can be deleted yourself as described in Section 3, item 5, or you can contact us to remove your scores from the Game's leaderboard. You can stop all data processing by the Game at any time by uninstalling it.</p>
+    <h2>9. Changes to this policy</h2>
     <p>If this policy changes, we will update the version number and effective date above and publish the new version in the Game and on our website.</p>
-    <h2>8. Contact</h2>
+    <h2>10. Contact</h2>
     <p>If you have any questions about this Privacy Policy, please contact yue.witness@gmail.com.</p>
   </div>
 </main>
